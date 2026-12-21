@@ -187,7 +187,7 @@ export function HomeScreen({
           </div>
 
           {/* Quick category horizontal strip */}
-          <div className="no-scrollbar mt-3 flex gap-4 overflow-x-auto px-4 pb-1">
+          <div className="no-scrollbar mt-1.5 flex gap-4 overflow-x-auto px-4 pb-1 pt-3">
             {QUICK_CATEGORIES.map((cat) => {
               const Icon = CATEGORY_ICONS[cat.id] || LayoutGrid;
               const active = activeCategory === cat.id;
@@ -205,7 +205,7 @@ export function HomeScreen({
                   >
                     <Icon className="h-[18px] w-[18px]" />
                     {cat.badge && (
-                      <span className="absolute -right-2 -top-1 rounded bg-[#16A34A] px-1 py-[1px] text-[7px] font-extrabold text-white">
+                      <span className="absolute -right-2 -top-1.5 whitespace-nowrap rounded bg-[#16A34A] px-1 py-[1px] text-[7px] font-extrabold leading-none text-white">
                         {cat.badge}
                       </span>
                     )}
